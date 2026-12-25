@@ -3,5 +3,5 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/doodle_verse/', plugins: [react()],
+  base: process.env.RENDER ? '/' : '/doodle_verse/', plugins: [react()],
 })
